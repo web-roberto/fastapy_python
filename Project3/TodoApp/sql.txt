@@ -1,0 +1,23 @@
+INSERT INTO todos (title, description, priority, complete) values ('Go to store','Pick up eggs', 5, False);
+
+
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyb2JlcnRvYWxvbnNvIiwiaWQiOjEsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc2NDE3MjQyNn0.78iKvVtC1QcqsNyV96-SXhNQyReH5vAZnAM5wXk9V7s",
+  "token_type": "bearer"
+}
+1. post /auth/ y he creado el usuario roberto como 'admin'
+me pide secret y lo copio del codigo (auth.py) a aquí
+2. post /auth/token -> login
+el username: robertoalonso que soy admin
+  password 12345678
+  cliend_id 1
+  client secret el de la app codifiaco
+  -> me devuelve un token que lo resaré en las siguienes pedicones (en response body)
+2. lee todos (vacío) -> arriba derecha de Swagger click en Authorize y pide:
+
+ERRORES:GET / HTTP/1.1" 401 Unauthorized -> click en Authorizase el Swagger
+
+pepe
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwZXBlIiwiaWQiOjMsInJvbGUiOiJjYXB1bGxvIiwiZXhwIjoxNzY0MTc3NTkxfQ.f7NVNKVwCwRiaVAsf3XePKD4vlMcsOUTcC9jtX-1PHY",
+  "token_type": "bearer"
